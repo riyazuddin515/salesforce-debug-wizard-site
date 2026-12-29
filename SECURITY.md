@@ -2,7 +2,7 @@
 
 **Extension ID (Chrome Web Store):** `icmjmmheofkikaocildkjccphgoaania`  
 **Manifest Version:** 3 (`minimum_chrome_version: "102"`)  
-**Repository:** https://github.com/riyazuddin515/salesforce-debug-wizard
+**Repository:** https://github.com/riyazuddin515/salesforce-debug-wizard-site
 
 This document summarizes the extension's permission scope, security controls, and data flow for enterprise security reviews (including Palo Alto Prisma Browser allowlisting).
 
@@ -75,5 +75,4 @@ No data leaves the user's browser except direct HTTPS requests to the authentica
 
 ## Reporting a Vulnerability
 
-If you discover a security issue, please report it privately via GitHub Security Advisories or open an issue without including sensitive org data or session tokens at:  
-https://github.com/riyazuddin515/salesforce-debug-wizard/security/advisories
+If you discover a security issue, please open an issue at https://github.com/riyazuddin515/salesforce-debug-wizard-site/issues or email riyazuddin515@gmail.com, without including sensitive org data or session tokens.
