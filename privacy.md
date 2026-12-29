@@ -2,7 +2,7 @@
 
 **Effective Date:** December 28, 2026  
 **Extension ID (Chrome Web Store):** `icmjmmheofkikaocildkjccphgoaania`  
-**Repository:** https://github.com/riyazuddin515/salesforce-debug-wizard
+**Repository:** https://github.com/riyazuddin515/salesforce-debug-wizard-site
 
 ## Summary
 
