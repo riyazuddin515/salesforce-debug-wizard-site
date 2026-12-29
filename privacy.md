@@ -37,5 +37,4 @@ Salesforce Debug Wizard does **not** sell, rent, share, or transfer user data to
 
 ## Contact
 
-For privacy questions or enterprise compliance inquiries, please open an issue at:  
-https://github.com/riyazuddin515/salesforce-debug-wizard/issues
+For privacy questions or enterprise compliance inquiries, please open an issue at https://github.com/riyazuddin515/salesforce-debug-wizard-site/issues or email riyazuddin515@gmail.com.
