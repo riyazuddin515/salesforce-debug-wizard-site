@@ -1,6 +1,6 @@
 # Salesforce Debug Wizard
 
-View, search, download and delete Salesforce debug logs, filter by username, and manage trace flags — free Chrome extension.
+View, search, download and delete Salesforce debug logs, filter by username, and manage trace flags — a Chrome extension.
 
 **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/icmjmmheofkikaocildkjccphgoaania)**
 
